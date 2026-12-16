@@ -35,3 +35,31 @@ src/
 │   └── TaskView.vue         # Vista principal, formulario y proveedor de filtros
 ├── App.vue                  # Layout principal con <RouterView/>
 └── main.ts                  # Inicialización de Vue, Pinia y Vue Router
+
+```
+
+## Requisitos
+- Node.js 18+
+- npm
+
+1. Instalar dependencias
+
+```npm install```
+
+2. Variables de entorno
+
+```VITE_API_BASE_URL=[https://jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com)```
+
+3. Scripts disponibles
+
+# Levantar servidor local de desarrollo (Vite)
+npm run dev
+
+# Ejecutar la suite completa de pruebas unitarias una vez
+npm test
+
+# Ejecutar Vitest en modo interactivo (watch)
+npm run test:watch
+
+# Verificar tipos de TypeScript y generar bundle de producción
+npm run build
